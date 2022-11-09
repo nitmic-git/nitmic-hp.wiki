@@ -1,1 +1,1 @@
-NITmicHP => <p><a href="http://nitmic.club.nitech.ac.jp/" target="_blank">http://nitmic.club.nitech.ac.jp/</a></p>
+NITmicHP => <p><a href="http://nitmic.club.nitech.ac.jp/" target="_blank">aaaa</a></p>
