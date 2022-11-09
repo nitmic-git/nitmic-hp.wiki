@@ -1,1 +1,1 @@
-NITmicHP => [http://nitmic.club.nitech.ac.jp/](http://nitmic.club.nitech.ac.jp/){:target="_blank"}
+NITmicHP => <a href="http://nitmic.club.nitech.ac.jp/" target="_blank">http://nitmic.club.nitech.ac.jp/</a>
