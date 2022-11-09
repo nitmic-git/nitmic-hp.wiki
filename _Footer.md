@@ -1,1 +1,1 @@
-aaaaaaaa
+NITmicHP => http://nitmic.club.nitech.ac.jp/
