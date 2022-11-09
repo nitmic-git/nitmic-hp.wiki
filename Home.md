@@ -1,5 +1,4 @@
-# aa
-
+# NITmicホームページのドキュメント
 # aaaa
 
 ### aaaaa
