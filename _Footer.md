@@ -1,1 +1,1 @@
-NITmicHP => <a href="http://nitmic.club.nitech.ac.jp/" target="_blank" rel="noopener noreferrer">http://nitmic.club.nitech.ac.jp/</a>
+NITMic 公式サイト => <a href="http://nitmic.club.nitech.ac.jp/" target="_blank" rel="noopener noreferrer">http://nitmic.club.nitech.ac.jp/</a>
