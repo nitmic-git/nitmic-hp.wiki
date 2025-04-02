@@ -1,7 +1,7 @@
 ## Overview
 名古屋工業大学課外活動団体「名古屋工業大学コンピュータ倶楽部」通称NITmic ホームページの運用Wikiへようこそ。
 
-2022/11/09現在、ホームページはGithub、Hugoを利用して動作しています。詳細->　[ホームページの構成](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AE%E6%A7%8B%E6%88%90)
+2022/11/09現在、ホームページはGitHub、HUGOを利用して動作しています。詳細->　[ホームページの構成](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AE%E6%A7%8B%E6%88%90)
 
 ## Pages
 |ページ名|内容|
