@@ -181,7 +181,8 @@ Commit Messageに`#000`(issue番号)を入れると、commitがissueに紐つい
 
 
 ![プルリクエストの作成](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/img_howto/create_PR_2.webp)
-このとき、コミットメッセージに`closes #000`(issue番号)という文言を入れると、プルリクエストがmergeされたときに、自動でissueが閉じるようになります。
+
+このとき、descriptionに`closes #000`(issue番号)という文言を入れると、プルリクエストがmergeされたときに、自動でissueが閉じるようになります。
 
 (`closes`以外にも[同じ効果のある文言がいくつかあります。](https://docs.github.com/ja/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue) VSCodeでは`fixes`が出てきました。)
 
