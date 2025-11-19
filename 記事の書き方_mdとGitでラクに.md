@@ -43,6 +43,7 @@ GitHub Issue関連が難しいなと思ったら、Markdownで執筆して[か�
    - その他の項目は変更する必要はありません。`Create branch`を押してブランチを作成しましょう。
 5. これにて準備は完了です。右下の**Development** に今作成したブランチが表示されているので、これをクリックしてブランチを表示し、作業を開始しましょう。
    - [リポジトリのトップページ](https://github.com/nitmic/nitmic.club.nitech.ac.jp)からブランチを選択することでもブランチを表示することが出来ます。
+
 ![新しいissueの作成](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/img_howto/new_issue.webp)
 
 
@@ -55,6 +56,7 @@ GitHub Issue関連が難しいなと思ったら、Markdownで執筆して[か�
 リポジトリを自分のPCにclone(同期)させて作業します。使い慣れた環境がある方は一番快適だと思います。gitコマンドやGitHub Desktop、VSCodeの拡張機能などを用いてクローンします。VSCodeなど、好きなテキストエディタで執筆作業をしましょう。
 
 GitHub Desktopを使う場合は、リポジトリのページでブランチを選択したあと、右上の`<>Code`をクリックし、`Open with GitHub Desktop`をクリックし、GitHub Desktop内でブランチが切り替わっていることを確認したのち作業に入りましょう。VSCodeを使う場合は、`Repository`->`Open with Visual Studio Code` をクリックして起動できます。
+
 ![Open with GitHub Desktop](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/記事の書き方_mdとGitでラクに/open_with_github_desktop.webp)
 
 
@@ -169,7 +171,9 @@ Commit Messageに`#000`(issue番号)を入れると、commitがissueに紐つい
 書き終わったら保存して、Commitを作成します。
 
 (コミットメッセージではなく、descriptionに書いても良いです。)
+
 ![コミットの作成](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/img_howto/commit_message.webp)
+
 コミットを作成したらプッシュしましょう。コミットメッセージにissue番号を入れるのも忘れずに！
 
 (このリポジトリでは、画像のように`clolses`)とコミットメッセージに入れても、自動でissueは閉じないようになっています。
@@ -177,8 +181,8 @@ Commit Messageに`#000`(issue番号)を入れると、commitがissueに紐つい
 
 #### プルリクエストの作成
 ![プルリクエストの作成](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/img_howto/create_PR_1.webp)
-`Compare & pull request` をクリックして、プルリクエストを作成しましょう。
 
+`Compare & pull request` をクリックして、プルリクエストを作成しましょう。
 
 ![プルリクエストの作成](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/img_howto/create_PR_2.webp)
 
@@ -186,8 +190,10 @@ Commit Messageに`#000`(issue番号)を入れると、commitがissueに紐つい
 
 (`closes`以外にも[同じ効果のある文言がいくつかあります。](https://docs.github.com/ja/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue) VSCodeでは`fixes`が出てきました。)
 
-`Create pull request`を押して、PRの作成を完了します。
+`base`はマージする対象のブランチを示します。これが`main`であることを確認してください。その後、`Create pull request`を押して、PRの作成を完了します。
+
 #### あとは待つだけ！
+
 ここまで終わったら、執筆が終わった旨をDiscordのホームページチャンネルに報告しましょう。プルリクエストが承諾されるには、最低2人にレビューされる必要があります。
 
 レビューがされたら、プルリクエストが承諾され、自動でissueが閉じます。数分後にはホームページに新たな記事が掲載されているでしょう。
