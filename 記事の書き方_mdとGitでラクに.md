@@ -1,7 +1,7 @@
 # 【記事の書き方】MarkdownとGitでラクに書く
 
 ## はじめに
-GitHub Issue関連が難しいなと思ったら、Markdownで執筆して[かんたん編](記事の書き方_かんたん編.md)のようにDiscordにファイルを投げてください。
+GitHub Issue関連が難しいなと思ったら、Markdownで執筆して[かんたん編](記事の書き方_かんたん編)のようにDiscordにファイルを投げてください。
 
 ### NITMicホームページの仕組み
 記事に関するデータは、`nitmic.club.nitech.ac.jp/content/`（文章データ:`.md`ファイル）と`nitmic.club.nitech.ac.jp/static/images/`（画像データ）に存在します。  
@@ -19,7 +19,7 @@ GitHub Issue関連が難しいなと思ったら、Markdownで執筆して[か�
 - 基本的なMarkdownテキストファイルの拡張子(形式)は`.md`です。
 
 ### issueを使った管理
-![Issue 一覧](記事の書き方_mdとGitでラクに/issues_list.webp)
+![Issue 一覧](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/img_howto/issues_list.webp)
 - **issue** はGitHubの機能の一つです。複数人でリポジトリを管理する際のタスク、担当者、進捗、確認などを円滑行えるようになります。
 - issueを立ててから記事執筆を行うことで、どの記事が執筆中か、誰が書いているか、どのブランチで作業しているかなどの情報が一目でわかるようになります。
   - ちなみにNITMicホームページのリポジトリはmainブランチへ直接pushできないようになっています。
@@ -43,7 +43,7 @@ GitHub Issue関連が難しいなと思ったら、Markdownで執筆して[か�
    - その他の項目は変更する必要はありません。`Create branch`を押してブランチを作成しましょう。
 5. これにて準備は完了です。右下の**Development** に今作成したブランチが表示されているので、これをクリックしてブランチを表示し、作業を開始しましょう。
    - [リポジトリのトップページ](https://github.com/nitmic/nitmic.club.nitech.ac.jp)からブランチを選択することでもブランチを表示することが出来ます。
-![新しいissueの作成](記事の書き方_mdとGitでラクに/new_issue.webp)
+![新しいissueの作成](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/img_howto/new_issue.webp)
 
 
 ### 記事の執筆環境の選択
@@ -55,14 +55,14 @@ GitHub Issue関連が難しいなと思ったら、Markdownで執筆して[か�
 リポジトリを自分のPCにclone(同期)させて作業します。使い慣れた環境がある方は一番快適だと思います。gitコマンドやGitHub Desktop、VSCodeの拡張機能などを用いてクローンします。VSCodeなど、好きなテキストエディタで執筆作業をしましょう。
 
 GitHub Desktopを使う場合は、リポジトリのページでブランチを選択したあと、右上の`<>Code`をクリックし、`Open with GitHub Desktop`をクリックし、GitHub Desktop内でブランチが切り替わっていることを確認したのち作業に入りましょう。VSCodeを使う場合は、`Repository`->`Open with Visual Studio Code` をクリックして起動できます。
-![Open with GitHub Desktop](記事の書き方_mdとGitでラクに/open_with_github_desktop.webp)
+![Open with GitHub Desktop](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/記事の書き方_mdとGitでラクに/open_with_github_desktop.webp)
 
 
 #### mdファイル・画像を直接pushする
 GitHubのリポジトリのWebページ上で`Add a file` -> `Create new file`または`Upload files`をして、`content/post/`に直接ファイルをpushできます。または、追加した記事のmdファイルをGitHub上で編集できます。やりづらいですが、スマホ等の劣悪な環境から軽微な修正を行うときには便利かもしれません。間違えてmainブランチをいじらないように…。
 
 #### 記事の見た目をプレビューしながら執筆する
-ローカル環境にHugoをインストールするか、ローカル/ブラウザ版VSCodeのいずれかでdev containerを使うなどすると、記事の見た目を確認しながら作業することが出来ます。詳細は[【記事の書き方】MarkdownとGitでラクに書く](記事の書き方_mdとGitでラクに.md)にあります。
+ローカル環境にHugoをインストールするか、ローカル/ブラウザ版VSCodeのいずれかでdev containerを使うなどすると、記事の見た目を確認しながら作業することが出来ます。詳細は[【記事の書き方】プレビューしながら書く](記事の書き方_プレビューしながら書く)にあります。
 
 
 ### 記事の作成
@@ -169,18 +169,18 @@ Commit Messageに`#000`(issue番号)を入れると、commitがissueに紐つい
 書き終わったら保存して、Commitを作成します。
 
 (コミットメッセージではなく、descriptionに書いても良いです。)
-![コミットの作成](記事の書き方_mdとGitでラクに/commit_message.webp)
+![コミットの作成](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/img_howto/commit_message.webp)
 コミットを作成したらプッシュしましょう。コミットメッセージにissue番号を入れるのも忘れずに！
 
 (このリポジトリでは、画像のように`clolses`)とコミットメッセージに入れても、自動でissueは閉じないようになっています。
 
 
 #### プルリクエストの作成
-![プルリクエストの作成](記事の書き方_mdとGitでラクに/create_PR_1.webp)
+![プルリクエストの作成](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/img_howto/create_PR_1.webp)
 `Compare & pull request` をクリックして、プルリクエストを作成しましょう。
 
 
-![プルリクエストの作成](記事の書き方_mdとGitでラクに/create_PR_2.webp)
+![プルリクエストの作成](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/img_howto/create_PR_2.webp)
 このとき、コミットメッセージに`closes #000`(issue番号)という文言を入れると、プルリクエストがmergeされたときに、自動でissueが閉じるようになります。
 
 (`closes`以外にも[同じ効果のある文言がいくつかあります。](https://docs.github.com/ja/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue) VSCodeでは`fixes`が出てきました。)
