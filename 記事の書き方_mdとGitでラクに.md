@@ -55,9 +55,15 @@ GitHub Issue関連が難しいなと思ったら、Markdownで執筆して[か�
 #### ローカル環境で作業する
 リポジトリを自分のPCにclone(同期)させて作業します。使い慣れた環境がある方は一番快適だと思います。gitコマンドやGitHub Desktop、VSCodeの拡張機能などを用いてクローンします。VSCodeなど、好きなテキストエディタで執筆作業をしましょう。
 
+下記のコマンドを実行することでこのリポジトリをローカルに clone することができます：
+
+```
+$ git clone git@github.com:nitmic/nitmic.club.nitech.ac.jp.git
+```
+
 GitHub Desktopを使う場合は、リポジトリのページでブランチを選択したあと、右上の`<>Code`をクリックし、`Open with GitHub Desktop`をクリックし、GitHub Desktop内でブランチが切り替わっていることを確認したのち作業に入りましょう。VSCodeを使う場合は、`Repository`->`Open with Visual Studio Code` をクリックして起動できます。
 
-![Open with GitHub Desktop](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/記事の書き方_mdとGitでラクに/open_with_github_desktop.webp)
+![Open with GitHub Desktop](https://github.com/nitmic/nitmic.club.nitech.ac.jp/wiki/img_howto/open_with_github_desktop.webp)
 
 
 #### mdファイル・画像を直接pushする
